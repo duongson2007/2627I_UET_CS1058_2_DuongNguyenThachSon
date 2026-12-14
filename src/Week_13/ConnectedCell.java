@@ -4,7 +4,7 @@ import edu.princeton.cs.algs4.In;
 import edu.princeton.cs.algs4.Queue;
 import edu.princeton.cs.algs4.StdOut;
 
-public class W13_25020348 {
+public class ConnectedCell {
 
     private static final int[] DR = { -1, -1, -1,  0, 0,  1, 1, 1 };
     private static final int[] DC = { -1,  0,  1, -1, 1, -1, 0, 1 };
